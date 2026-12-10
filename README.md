@@ -152,6 +152,6 @@ If that sounds like your frequency, let's build together.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00F5FF,50:7C5CFF,100:FF4FD8" width="100%" alt="Neon divider" />
 
-<sub><code>CODE × PRODUCT × MOTION  × INTELLIGENCE</code></sub>
+<sub><code>CODE × PRODUCT × MOTION × INTELLIGENCE</code></sub>
 
 </div>
