@@ -130,6 +130,10 @@ I build across the stack—from autonomous AI workflows, financial & weather int
 
 <img width="100%" src="./assets/developer-telemetry.svg" alt="Srujan's GitHub system telemetry, language breakdown, and 52-week contribution activity wave" />
 
+<br /><br />
+
+<a href="https://ashyftw.pages.dev/u/srujanmirji10"><img src="https://ashyftw.pages.dev/v1/embed/srujanmirji10.svg" alt="ashy" /></a>
+
 </div>
 
 <br />
