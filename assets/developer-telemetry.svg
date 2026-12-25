@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550" role="img" aria-labelledby="title desc">
   <title id="title">Srujan Mirji — Developer Telemetry &amp; Contribution Activity</title>
-  <desc id="desc">GitHub telemetry card displaying 3355 annual contributions, 2818 commits, 490 pull requests, 51 repositories, and a 52-week contribution activity graph.</desc>
+  <desc id="desc">GitHub telemetry card displaying 3537 annual contributions, 2996 commits, 495 pull requests, 50 repositories, and a 52-week contribution activity graph.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#050814"/>
@@ -41,16 +41,16 @@
 
   <g font-family="monospace" font-size="13">
     <text x="64" y="108" fill="#9fb0d6">Annual Contributions</text>
-    <text x="315" y="108" text-anchor="end" fill="#ffffff" font-weight="700" font-size="15">3,355</text>
+    <text x="315" y="108" text-anchor="end" fill="#ffffff" font-weight="700" font-size="15">3,537</text>
 
     <text x="64" y="138" fill="#9fb0d6">Commits (12 Months)</text>
-    <text x="315" y="138" text-anchor="end" fill="#00f5ff" font-weight="700" font-size="15">2,818</text>
+    <text x="315" y="138" text-anchor="end" fill="#00f5ff" font-weight="700" font-size="15">2,996</text>
 
     <text x="64" y="168" fill="#9fb0d6">Pull Requests Merged</text>
-    <text x="315" y="168" text-anchor="end" fill="#c8a8ff" font-weight="700" font-size="15">490</text>
+    <text x="315" y="168" text-anchor="end" fill="#c8a8ff" font-weight="700" font-size="15">495</text>
 
     <text x="64" y="198" fill="#9fb0d6">Public &amp; Private Repos</text>
-    <text x="315" y="198" text-anchor="end" fill="#ff7ae2" font-weight="700" font-size="15">51</text>
+    <text x="315" y="198" text-anchor="end" fill="#ff7ae2" font-weight="700" font-size="15">50</text>
 
     <text x="64" y="228" fill="#9fb0d6">Active Repo Footprint</text>
     <text x="315" y="228" text-anchor="end" fill="#5eead4" font-weight="700" font-size="15">48 repos</text>
@@ -73,7 +73,7 @@
   <g font-family="monospace">
     <rect x="580" y="88" width="170" height="76" rx="12" fill="#0d1630" stroke="#00f5ff" stroke-opacity="0.3"/>
     <text x="598" y="113" fill="#8596bd" font-size="10.5">PEAK WEEKLY BURST</text>
-    <text x="598" y="145" fill="#00f5ff" font-size="24" font-weight="800">474 <tspan font-size="12" fill="#9fb0d6">commits</tspan></text>
+    <text x="598" y="145" fill="#00f5ff" font-size="24" font-weight="800">618 <tspan font-size="12" fill="#9fb0d6">commits</tspan></text>
 
     <rect x="768" y="88" width="170" height="76" rx="12" fill="#0d1630" stroke="#a879ff" stroke-opacity="0.3"/>
     <text x="786" y="113" fill="#8596bd" font-size="10.5">LONGEST STREAK</text>
@@ -81,52 +81,52 @@
 
     <rect x="956" y="88" width="178" height="76" rx="12" fill="#0d1630" stroke="#ff4fd8" stroke-opacity="0.3"/>
     <text x="974" y="113" fill="#8596bd" font-size="10.5">ACTIVE BUILD DAYS</text>
-    <text x="974" y="145" fill="#ff7ae2" font-size="24" font-weight="800">279 <tspan font-size="12" fill="#9fb0d6">/ 365d</tspan></text>
+    <text x="974" y="145" fill="#ff7ae2" font-size="24" font-weight="800">280 <tspan font-size="12" fill="#9fb0d6">/ 365d</tspan></text>
   </g>
 
   <text x="580" y="187" fill="#8596bd" font-size="10.5" font-family="monospace" letter-spacing="1">DOMINANT REPOSITORY LANGUAGES</text>
-    <rect x="580.0" y="198" width="314.0" height="10" rx="4" fill="#00F5FF"/>
-    <rect x="897.0" y="198" width="79.2" height="10" rx="4" fill="#FACC15"/>
-    <rect x="979.2" y="198" width="67.4" height="10" rx="4" fill="#FF4FD8"/>
-    <rect x="1049.6" y="198" width="44.0" height="10" rx="4" fill="#A879FF"/>
-    <rect x="1096.6" y="198" width="20.4" height="10" rx="4" fill="#38BDF8"/>
-    <circle cx="580" cy="228" r="4.5" fill="#00F5FF"/><text x="590" y="232" fill="#d4dfff" font-size="11.5" font-family="monospace">TypeScript 59%</text>
-    <circle cx="692" cy="228" r="4.5" fill="#FACC15"/><text x="702" y="232" fill="#d4dfff" font-size="11.5" font-family="monospace">JavaScript 15%</text>
+    <rect x="580.0" y="198" width="297.0" height="10" rx="4" fill="#00F5FF"/>
+    <rect x="880.0" y="198" width="81.0" height="10" rx="4" fill="#FACC15"/>
+    <rect x="964.0" y="198" width="69.0" height="10" rx="4" fill="#FF4FD8"/>
+    <rect x="1036.0" y="198" width="57.0" height="10" rx="4" fill="#A879FF"/>
+    <rect x="1096.0" y="198" width="21.0" height="10" rx="4" fill="#38BDF8"/>
+    <circle cx="580" cy="228" r="4.5" fill="#00F5FF"/><text x="590" y="232" fill="#d4dfff" font-size="11.5" font-family="monospace">TypeScript 56%</text>
+    <circle cx="692" cy="228" r="4.5" fill="#FACC15"/><text x="702" y="232" fill="#d4dfff" font-size="11.5" font-family="monospace">JavaScript 16%</text>
     <circle cx="804" cy="228" r="4.5" fill="#FF4FD8"/><text x="814" y="232" fill="#d4dfff" font-size="11.5" font-family="monospace">HTML 13%</text>
-    <circle cx="916" cy="228" r="4.5" fill="#A879FF"/><text x="926" y="232" fill="#d4dfff" font-size="11.5" font-family="monospace">Python 9%</text>
+    <circle cx="916" cy="228" r="4.5" fill="#A879FF"/><text x="926" y="232" fill="#d4dfff" font-size="11.5" font-family="monospace">Python 11%</text>
     <circle cx="1028" cy="228" r="4.5" fill="#38BDF8"/><text x="1038" y="232" fill="#d4dfff" font-size="11.5" font-family="monospace">CSS 4%</text>
 
   <!-- BOTTOM CARD: 52-WEEK CONTRIBUTION WAVE -->
   <rect x="36" y="278" width="1128" height="238" rx="18" fill="url(#cardBg)" stroke="#7c5cff" stroke-opacity="0.35"/>
   <text x="64" y="314" fill="#effcff" font-size="15" font-family="Arial, Helvetica, sans-serif" font-weight="800" letter-spacing="2.4">03 // 52-WEEK CONTRIBUTION ACTIVITY WAVE</text>
-  <text x="1134" y="314" text-anchor="end" fill="#8f9bb8" font-size="11" font-family="monospace">PEAK WEEK: 474 CONTRIBUTIONS • TOTAL: 3,355</text>
+  <text x="1134" y="314" text-anchor="end" fill="#8f9bb8" font-size="11" font-family="monospace">PEAK WEEK: 618 CONTRIBUTIONS • TOTAL: 3,537</text>
 
   <!-- Horizontal Guide Lines -->
   <g stroke="#7c72ff" stroke-opacity="0.14" stroke-dasharray="4 4" font-family="monospace" font-size="10" fill="#68789e">
     <line x1="76" y1="345" x2="1136" y2="345"/>
-    <text x="66" y="349" text-anchor="end" stroke="none">474</text>
+    <text x="66" y="349" text-anchor="end" stroke="none">618</text>
     <line x1="76" y1="415" x2="1136" y2="415"/>
-    <text x="66" y="419" text-anchor="end" stroke="none">237</text>
+    <text x="66" y="419" text-anchor="end" stroke="none">309</text>
     <line x1="76" y1="485" x2="1136" y2="485"/>
     <text x="66" y="489" text-anchor="end" stroke="none">0</text>
   </g>
 
-  <path d="M 76.0 477.4 L 96.8 478.4 L 117.6 474.6 L 138.4 475.2 L 159.1 477.4 L 179.9 481.2 L 200.7 478.0 L 221.5 475.2 L 242.3 475.2 L 263.1 477.7 L 283.8 463.8 L 304.6 473.0 L 325.4 476.1 L 346.2 475.5 L 367.0 479.6 L 387.8 477.4 L 408.5 475.5 L 429.3 479.3 L 450.1 478.0 L 470.9 477.7 L 491.7 479.3 L 512.5 478.7 L 533.3 473.9 L 554.0 483.1 L 574.8 485.0 L 595.6 485.0 L 616.4 485.0 L 637.2 484.1 L 658.0 481.2 L 678.7 479.3 L 699.5 484.4 L 720.3 481.2 L 741.1 467.9 L 761.9 460.3 L 782.7 469.8 L 803.5 477.4 L 824.2 466.6 L 845.0 469.2 L 865.8 479.6 L 886.6 482.5 L 907.4 453.4 L 928.2 472.7 L 948.9 442.0 L 969.7 460.0 L 990.5 398.3 L 1011.3 453.0 L 1032.1 452.7 L 1052.9 444.2 L 1073.6 456.5 L 1094.4 373.3 L 1115.2 335.0 L 1136.0 347.3 L 1136.0 485.0 L 76.0 485.0 Z" fill="url(#waveArea)"/>
-  <path d="M 76.0 477.4 L 96.8 478.4 L 117.6 474.6 L 138.4 475.2 L 159.1 477.4 L 179.9 481.2 L 200.7 478.0 L 221.5 475.2 L 242.3 475.2 L 263.1 477.7 L 283.8 463.8 L 304.6 473.0 L 325.4 476.1 L 346.2 475.5 L 367.0 479.6 L 387.8 477.4 L 408.5 475.5 L 429.3 479.3 L 450.1 478.0 L 470.9 477.7 L 491.7 479.3 L 512.5 478.7 L 533.3 473.9 L 554.0 483.1 L 574.8 485.0 L 595.6 485.0 L 616.4 485.0 L 637.2 484.1 L 658.0 481.2 L 678.7 479.3 L 699.5 484.4 L 720.3 481.2 L 741.1 467.9 L 761.9 460.3 L 782.7 469.8 L 803.5 477.4 L 824.2 466.6 L 845.0 469.2 L 865.8 479.6 L 886.6 482.5 L 907.4 453.4 L 928.2 472.7 L 948.9 442.0 L 969.7 460.0 L 990.5 398.3 L 1011.3 453.0 L 1032.1 452.7 L 1052.9 444.2 L 1073.6 456.5 L 1094.4 373.3 L 1115.2 335.0 L 1136.0 347.3" fill="none" stroke="url(#waveLine)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="76.0" cy="477.4" r="2.5" fill="#00f5ff"/>
-    <circle cx="159.1" cy="477.4" r="2.5" fill="#00f5ff"/>
-    <circle cx="242.3" cy="475.2" r="2.5" fill="#00f5ff"/>
-    <circle cx="325.4" cy="476.1" r="2.5" fill="#00f5ff"/>
-    <circle cx="408.5" cy="475.5" r="2.5" fill="#00f5ff"/>
-    <circle cx="491.7" cy="479.3" r="2.5" fill="#00f5ff"/>
+  <path d="M 76.0 479.2 L 96.8 479.9 L 117.6 477.0 L 138.4 477.5 L 159.1 479.2 L 179.9 482.1 L 200.7 479.7 L 221.5 477.5 L 242.3 477.5 L 263.1 479.4 L 283.8 468.7 L 304.6 475.8 L 325.4 478.2 L 346.2 477.7 L 367.0 480.9 L 387.8 479.2 L 408.5 477.7 L 429.3 480.6 L 450.1 479.7 L 470.9 479.4 L 491.7 480.6 L 512.5 480.1 L 533.3 476.5 L 554.0 483.5 L 574.8 485.0 L 595.6 485.0 L 616.4 485.0 L 637.2 484.3 L 658.0 482.1 L 678.7 480.6 L 699.5 484.5 L 720.3 482.1 L 741.1 471.9 L 761.9 466.1 L 782.7 473.3 L 803.5 479.2 L 824.2 470.9 L 845.0 472.9 L 865.8 480.9 L 886.6 483.1 L 907.4 460.7 L 928.2 475.8 L 948.9 452.0 L 969.7 465.8 L 990.5 418.5 L 1011.3 460.5 L 1032.1 460.2 L 1052.9 453.7 L 1073.6 463.2 L 1094.4 399.3 L 1115.2 370.0 L 1136.0 335.0 L 1136.0 485.0 L 76.0 485.0 Z" fill="url(#waveArea)"/>
+  <path d="M 76.0 479.2 L 96.8 479.9 L 117.6 477.0 L 138.4 477.5 L 159.1 479.2 L 179.9 482.1 L 200.7 479.7 L 221.5 477.5 L 242.3 477.5 L 263.1 479.4 L 283.8 468.7 L 304.6 475.8 L 325.4 478.2 L 346.2 477.7 L 367.0 480.9 L 387.8 479.2 L 408.5 477.7 L 429.3 480.6 L 450.1 479.7 L 470.9 479.4 L 491.7 480.6 L 512.5 480.1 L 533.3 476.5 L 554.0 483.5 L 574.8 485.0 L 595.6 485.0 L 616.4 485.0 L 637.2 484.3 L 658.0 482.1 L 678.7 480.6 L 699.5 484.5 L 720.3 482.1 L 741.1 471.9 L 761.9 466.1 L 782.7 473.3 L 803.5 479.2 L 824.2 470.9 L 845.0 472.9 L 865.8 480.9 L 886.6 483.1 L 907.4 460.7 L 928.2 475.8 L 948.9 452.0 L 969.7 465.8 L 990.5 418.5 L 1011.3 460.5 L 1032.1 460.2 L 1052.9 453.7 L 1073.6 463.2 L 1094.4 399.3 L 1115.2 370.0 L 1136.0 335.0" fill="none" stroke="url(#waveLine)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="76.0" cy="479.2" r="2.5" fill="#00f5ff"/>
+    <circle cx="159.1" cy="479.2" r="2.5" fill="#00f5ff"/>
+    <circle cx="242.3" cy="477.5" r="2.5" fill="#00f5ff"/>
+    <circle cx="325.4" cy="478.2" r="2.5" fill="#00f5ff"/>
+    <circle cx="408.5" cy="477.7" r="2.5" fill="#00f5ff"/>
+    <circle cx="491.7" cy="480.6" r="2.5" fill="#00f5ff"/>
     <circle cx="574.8" cy="485.0" r="2.5" fill="#00f5ff"/>
-    <circle cx="658.0" cy="481.2" r="2.5" fill="#00f5ff"/>
-    <circle cx="741.1" cy="467.9" r="2.5" fill="#00f5ff"/>
-    <circle cx="824.2" cy="466.6" r="2.5" fill="#00f5ff"/>
-    <circle cx="907.4" cy="453.4" r="2.5" fill="#00f5ff"/>
-    <circle cx="990.5" cy="398.3" r="4" fill="#ff4fd8" stroke="#ffffff" stroke-width="1.2"/>
-    <circle cx="1073.6" cy="456.5" r="2.5" fill="#00f5ff"/>
-    <circle cx="1094.4" cy="373.3" r="4" fill="#ff4fd8" stroke="#ffffff" stroke-width="1.2"/>
-    <circle cx="1115.2" cy="335.0" r="4" fill="#ff4fd8" stroke="#ffffff" stroke-width="1.2"/>
-    <circle cx="1136.0" cy="347.3" r="4" fill="#ff4fd8" stroke="#ffffff" stroke-width="1.2"/>
+    <circle cx="658.0" cy="482.1" r="2.5" fill="#00f5ff"/>
+    <circle cx="741.1" cy="471.9" r="2.5" fill="#00f5ff"/>
+    <circle cx="824.2" cy="470.9" r="2.5" fill="#00f5ff"/>
+    <circle cx="907.4" cy="460.7" r="2.5" fill="#00f5ff"/>
+    <circle cx="990.5" cy="418.5" r="2.5" fill="#00f5ff"/>
+    <circle cx="1073.6" cy="463.2" r="2.5" fill="#00f5ff"/>
+    <circle cx="1094.4" cy="399.3" r="4" fill="#ff4fd8" stroke="#ffffff" stroke-width="1.2"/>
+    <circle cx="1115.2" cy="370.0" r="4" fill="#ff4fd8" stroke="#ffffff" stroke-width="1.2"/>
+    <circle cx="1136.0" cy="335.0" r="4" fill="#ff4fd8" stroke="#ffffff" stroke-width="1.2"/>
 </svg>
